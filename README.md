@@ -1,0 +1,1 @@
+This project will first be used to demonstrate basic HTML skills and later include CSS. This is to be about recipes. 
